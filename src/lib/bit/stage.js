@@ -35,9 +35,7 @@ export function mountBit(box, { onNudge }) {
 
   const animator = new Animator(parts, { reduceMotion });
   const behavior = new Behavior(animator);
-  behavior.headphones = true;
-  animator.presence = 0;
-  animator.presenceTarget = 0;
+  behavior.headphones = true; // already standing: no climb-in on the portfolio
 
   const resize = () => {
     const w = box.clientWidth;
@@ -85,7 +83,6 @@ export function mountBit(box, { onNudge }) {
   let nudger = 0;
   let first = 0;
   let last = 0;
-  let entered = false;
   const frame = (now) => {
     const dt = Math.min(0.05, (now - last) / 1000);
     last = now;
@@ -96,10 +93,6 @@ export function mountBit(box, { onNudge }) {
 
   const start = () => {
     if (raf) return;
-    if (!entered) {
-      entered = true;
-      animator.setPresence(true); // he climbs in the first time he's shown
-    }
     addEventListener('pointermove', onMove);
     box.addEventListener('click', onClick);
     ticker = window.setInterval(() => behavior.tick('idle'), 250);
