@@ -47,7 +47,7 @@ export const qa: QA[] = [
   {
     keywords: ['building', 'project', 'projects', 'side project', 'working on'],
     answer:
-      'Right now: quorum, a Raft-replicated key-value store in C++20 with deterministic simulation testing; Rush Hour Café, a multi-agent pathfinding simulation; and Quidd, a personal finance app. All three are in the Projects section below.',
+      'Right now: quorum, a Raft-replicated key-value store in C++20 with deterministic simulation testing; Rush Hour Café, a multi-agent pathfinding simulation; Quidd, a personal finance app; and Bit, a 3D desk robot for macOS. All four are in the Projects section below.',
   },
   {
     keywords: ['quorum', 'raft', 'consensus', 'key-value', 'distributed'],
@@ -58,6 +58,11 @@ export const qa: QA[] = [
     keywords: ['rush hour', 'café', 'cafe', 'robot', 'pathfinding', 'multi-agent', 'warehouse'],
     answer:
       'Rush Hour Café is a C++20 multi-agent pathfinding sim with three planners: local rules, space-time A* and conflict-based search (CBS). You can play it in your browser: two cafés run side by side, and at 40 robots CBS made 29,597 deliveries in 20,000 ticks against 500 for local rules. The link is in the Projects section.',
+  },
+  {
+    keywords: ['bit', 'desk robot', 'desktop', 'macos', 'mac app', 'electron', 'three.js'],
+    answer:
+      "Bit is a 3D desk robot for macOS she's building with Electron and three.js. He keeps an eye on your calendar, deadlines and notifications, answers questions with Apple's on-device model through a small Swift helper, and hides when you're watching a video. You can download him for Mac from the Projects section.",
   },
   {
     keywords: ['trade simulator', 'level-2', 'market data', 'latency'],

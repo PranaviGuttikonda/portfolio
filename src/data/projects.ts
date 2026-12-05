@@ -1,10 +1,10 @@
-// Given: the "Things I've built" switcher, six projects in display order.
+// Given: the "Things I've built" switcher, seven projects in display order.
 // Approach: one list drives both the tabs and the stage. Problem/Result are kept for
 //   case-study pages and aren't shown in the switcher. Optional fields decide which
 //   buttons appear: no `code` → no Code button, no `caseStudy` → no Read case study,
-//   no `live` → no Play it live.
+//   no `live` → no Play it live, no `download` → no Download for Mac.
 
-export type PreviewKind = 'raft' | 'cafe-video' | 'quidd' | 'text';
+export type PreviewKind = 'raft' | 'cafe-video' | 'quidd' | 'bit' | 'text';
 
 export interface Project {
   id: string;
@@ -19,6 +19,7 @@ export interface Project {
   code?: string;
   caseStudy?: string; // only projects with a case-study page get "Read case study →"
   live?: string; // playable demo → "Play it live →"
+  download?: string; // app download → "Download for Mac →"
   problem?: string;
   result?: string;
 }
@@ -77,9 +78,26 @@ export const projects: Project[] = [
     result: '[RESULT]',
   },
   {
+    id: 'bit',
+    num: '04',
+    name: 'Bit',
+    oneLiner: 'A 3D desk robot that lives on your Mac and keeps an eye on your day.',
+    built:
+      "A 3D desk robot for macOS that keeps an eye on your calendar, deadlines and notifications, answers questions with Apple's on-device model, and hides itself when you're watching a video.",
+    highlight: 'On-device\u00a0AI\u00a0and\u00a0speech · Swift\u00a0helper · 47\u00a0tests',
+    tags: ['Electron', 'three.js', 'Swift', 'Foundation Models', 'macOS Accessibility'],
+    preview: 'bit',
+    inProgress: true,
+    code: 'https://github.com/PranaviGuttikonda/desk-bit',
+    download: 'https://github.com/PranaviGuttikonda/desk-bit/releases/latest',
+    problem:
+      'Reminders, deadlines and notifications are scattered across apps and easy to miss while you work.',
+    result: '[RESULT]',
+  },
+  {
     // Confidential: no code link.
     id: 'trade-simulator',
-    num: '04',
+    num: '05',
     name: 'Real-Time Trade Simulator',
     oneLiner: 'Level-2 market-data pipeline with latency profiling.',
     built: 'Level-2 market-data pipeline with latency profiling.',
@@ -88,7 +106,7 @@ export const projects: Project[] = [
   },
   {
     id: 'fake-news-detection',
-    num: '05',
+    num: '06',
     name: 'Fake News Detection',
     oneLiner: 'TF-IDF + Random Forest / SVM classifier, 86% accuracy.',
     built: 'TF-IDF + Random Forest / SVM classifier, 86% accuracy.',
@@ -97,7 +115,7 @@ export const projects: Project[] = [
   },
   {
     id: 'price-prediction',
-    num: '06',
+    num: '07',
     name: 'Price Prediction',
     oneLiner: 'ML pipeline with MLflow tracking and CI/CD.',
     built: 'ML pipeline with MLflow tracking and CI/CD.',
