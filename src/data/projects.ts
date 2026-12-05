@@ -44,8 +44,25 @@ export const projects: Project[] = [
       '1,000 seeds per fuzz suite · 4 Raft safety invariants checked every tick · linearizability checked on every client history',
   },
   {
-    id: 'rush-hour-cafe',
+    id: 'bit',
     num: '02',
+    name: 'Bit',
+    oneLiner: 'A 3D desk robot that lives on your Mac and keeps an eye on your day.',
+    built:
+      "A 3D desk robot for macOS that keeps an eye on your calendar, deadlines and notifications, answers questions with Apple's on-device model, and hides itself when you're watching a video.",
+    highlight: 'On-device\u00a0AI\u00a0and\u00a0speech · Swift\u00a0helper · 47\u00a0tests',
+    tags: ['Electron', 'three.js', 'Swift', 'Foundation Models', 'macOS Accessibility'],
+    preview: 'bit',
+    inProgress: true,
+    code: 'https://github.com/PranaviGuttikonda/desk-bit',
+    download: 'https://github.com/PranaviGuttikonda/desk-bit/releases/latest',
+    problem:
+      'Reminders, deadlines and notifications are scattered across apps and easy to miss while you work.',
+    result: '[RESULT]',
+  },
+  {
+    id: 'rush-hour-cafe',
+    num: '03',
     name: 'Rush Hour Café',
     oneLiner: 'Robot waiters that plan collision-free routes around a café you lay out.',
     built:
@@ -64,7 +81,7 @@ export const projects: Project[] = [
   },
   {
     id: 'quidd',
-    num: '03',
+    num: '04',
     name: 'Quidd',
     oneLiner: 'A budgeting app that shows what you can still safely spend.',
     built:
@@ -75,23 +92,6 @@ export const projects: Project[] = [
     code: 'https://github.com/PranaviGuttikonda/Quidd',
     problem:
       "Most budgeting apps tell you what you've already spent, not what you can still safely spend.",
-    result: '[RESULT]',
-  },
-  {
-    id: 'bit',
-    num: '04',
-    name: 'Bit',
-    oneLiner: 'A 3D desk robot that lives on your Mac and keeps an eye on your day.',
-    built:
-      "A 3D desk robot for macOS that keeps an eye on your calendar, deadlines and notifications, answers questions with Apple's on-device model, and hides itself when you're watching a video.",
-    highlight: 'On-device\u00a0AI\u00a0and\u00a0speech · Swift\u00a0helper · 47\u00a0tests',
-    tags: ['Electron', 'three.js', 'Swift', 'Foundation Models', 'macOS Accessibility'],
-    preview: 'bit',
-    inProgress: true,
-    code: 'https://github.com/PranaviGuttikonda/desk-bit',
-    download: 'https://github.com/PranaviGuttikonda/desk-bit/releases/latest',
-    problem:
-      'Reminders, deadlines and notifications are scattered across apps and easy to miss while you work.',
     result: '[RESULT]',
   },
   {

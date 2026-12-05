@@ -47,7 +47,7 @@ export const qa: QA[] = [
   {
     keywords: ['building', 'project', 'projects', 'side project', 'working on'],
     answer:
-      'Right now: quorum, a Raft-replicated key-value store in C++20 with deterministic simulation testing; Rush Hour Café, a multi-agent pathfinding simulation; Quidd, a personal finance app; and Bit, a 3D desk robot for macOS. All four are in the Projects section below.',
+      'Right now: quorum, a Raft-replicated key-value store in C++20 with deterministic simulation testing; Bit, a 3D desk robot for macOS; Rush Hour Café, a multi-agent pathfinding simulation; and Quidd, a personal finance app. All four are in the Projects section below.',
   },
   {
     keywords: ['quorum', 'raft', 'consensus', 'key-value', 'distributed'],
