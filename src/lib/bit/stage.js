@@ -43,7 +43,7 @@ export function mountBit(box, { onNudge }) {
     if (!w || !h) return;
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
-    camera.position.set(0, 2.05, w < 600 ? 7.2 : 8.4);
+    camera.position.set(0, 2.05, w < 600 ? 9.2 : 11);
     camera.lookAt(0, 1.75, 0);
     camera.updateProjectionMatrix();
   };
