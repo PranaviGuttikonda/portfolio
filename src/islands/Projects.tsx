@@ -5,6 +5,7 @@ import { SELECT_PROJECT_EVENT } from '../lib/selectProject';
 import RaftCluster from './previews/RaftCluster';
 import CafeVideo from './previews/CafeVideo';
 import QuiddPhone from './previews/QuiddPhone';
+import BitPreview from './previews/BitPreview';
 import TextPreview from './previews/TextPreview';
 import './Projects.css';
 
@@ -20,12 +21,14 @@ const renderPreview = (kind: PreviewKind, p: Project, active: boolean) => {
       return <CafeVideo active={active} />;
     case 'quidd':
       return <QuiddPhone />;
+    case 'bit':
+      return <BitPreview active={active} />;
     case 'text':
       return <TextPreview name={p.name} tags={p.tags} />;
   }
 };
 
-// Given: six projects, one shown on the stage at a time, tabs in a grid below.
+// Given: seven projects, one shown on the stage at a time, tabs in a grid below.
 // Approach:
 //   - WAI-ARIA tabs with a roving tabindex. Arrow keys (any direction) step through
 //     the grid in reading order; Home/End jump to the ends.
@@ -127,9 +130,22 @@ export default function Projects({ projects }: Props) {
                     Play it live →
                   </a>
                 )}
-                {/* Accent goes to the live demo when there is one. */}
+                {p.download && (
+                  <a
+                    href={p.download}
+                    class={`btn ${p.live ? 'btn--outline' : 'btn--accent'}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Download for Mac →
+                  </a>
+                )}
+                {/* Accent goes to the live demo or download when there is one. */}
                 {p.caseStudy && (
-                  <a href={p.caseStudy} class={`btn ${p.live ? 'btn--outline' : 'btn--accent'}`}>
+                  <a
+                    href={p.caseStudy}
+                    class={`btn ${p.live || p.download ? 'btn--outline' : 'btn--accent'}`}
+                  >
                     Read case study →
                   </a>
                 )}

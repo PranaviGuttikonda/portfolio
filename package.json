@@ -16,7 +16,8 @@
     "@astrojs/sitemap": "^3.7.6",
     "@vercel/analytics": "^2.0.1",
     "astro": "^7.4.13",
-    "preact": "^11.2.0"
+    "preact": "^11.2.0",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
